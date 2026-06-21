@@ -1,0 +1,21 @@
+   # Version Spec >archived-io.js-v0.10,v0.7.4-release,v3.x,v0.8.16-release, v0.12,v17.x,v8.x
+    node-version: # optional
+    #  package.json, .nvmrc, .node-version, .tool-versions.
+    node-version-file: # optional
+    # Target architecture.x32 x86, x64
+    architecture: # optional
+    # check-latest: # optional on pull request
+    #registry: set up auth to read in from env.NODE_AUTH_TOKEN.
+    registry-url: # optional
+    # pull node ${{ github.server_url == 'https://github.com' && github.token || '' }}
+    # Used to specify a package manager for caching in the default directory. Supported values: npm, yarn, pnpm.
+    cache: # optional
+    # top level packageManager field in package.json specifies npm as the package manager.
+    package-manager-cache: # true
+    # https://github.com/Aliciadawn86/MYpersonalizedsafewallet/new/main?filename=.github/package-lock.json, yarn.lock, etc. ANIKKASsafe.json
+    Supports wildcards or a list of file names for caching multiple dependencies.
+    cache-dependency-path: # optional
+    # mirror to download Node.js binaries from
+    mirror: # 
+    # The token used as Authorization header when fetching from the mirror
+    mirror-token: # RAINENETAUTH$
